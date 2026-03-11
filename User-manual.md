@@ -1,16 +1,13 @@
-# User manual
-
 ## Start Shizuku
 
 Shizuku supports startup in the following three ways.
 
-::: tip If you are using GrapheneOS
+> [!TIP]  
+> If you are using GrapheneOS<br> 
+> System settings - "Security" - "Secure app spawning" may need to be disabled.<br> 
+> [Source](https://github.com/RikkaApps/websites/pull/79#issue-1751837442)
 
-System settings - "Security" - "Secure app spawning" may need to be disabled.
 
-[Source](https://github.com/RikkaApps/websites/pull/79#issue-1751837442)
-
-:::
 
 ### Start with root
 
@@ -23,20 +20,21 @@ Starting with wireless debugging works on Android 11 or above. This startup meth
 #### Enable Wireless debugging
 
 1. Search the web for how to enable "Developer options" for your device model
-2. Enable "Developer options" and "USB Debugging"<br><br><img :src="$withBase('/images/enable_dev_options.png')" style="max-width:320px;width:100%">
-3. Enter "Wireless debugging"<br><br><img :src="$withBase('/images/enter_wireless_debugging.png')" style="max-width:320px;width:100%">
-4. Enable "Wireless debugging"<br><br><img :src="$withBase('/images/enable_wireless_debugging.png')" style="max-width:320px;width:100%">
-   
+2. Enable "Developer options" and "USB Debugging"<br><br><img width="320px" height="100%" src="https://github.com/user-attachments/assets/a2f2a5d0-6da4-4555-a850-e0561a237289" />
+3. Enter "Wireless debugging"<br><br><img width="320px" height="100%" src="https://github.com/user-attachments/assets/f66f95cc-7e32-4dc3-8eb3-83c42b48dd96" />
+4. Enable "Wireless debugging"<br><br><img width="320px" height="100%" src="https://github.com/user-attachments/assets/1bea7698-7a47-45b6-ae3d-302681168bdf" />
+
 #### Pairing (only needs once)
 
-1. Start pairing in Shizuku<br><img :src="$withBase('/images/start_paring_from_shizuku.png')" style="max-width:320px;width:100%">
+1. Start pairing in Shizuku<br><img width="320px" height="100%" src="https://github.com/user-attachments/assets/c61e5a7a-b546-465f-914b-3535a5c06684" />
 2. [Enable Wireless debugging](#enable-wireless-debugging)
-3. Tap "Pair device with pairing code" in "Wireless debugging"<br><img :src="$withBase('/images/start_pairing.png')" style="max-width:320px;width:100%">
-4. Enter pairing code in Shizuku's notificaiton<br><img :src="$withBase('/images/enter_pairing_code.png')" style="max-width:320px;width:100%">
+3. Tap "Pair device with pairing code" in "Wireless debugging"<br><img width="320px" height="100%" src="https://github.com/user-attachments/assets/ef2d3f68-9837-4058-8370-1bda1f0570cb" />
+4. Enter pairing code in Shizuku's notificaiton<br>
+<img width="320px" height="100%" alt="enter_pairing_code" src="https://github.com/user-attachments/assets/805181ef-f9d0-4259-9957-6fe1718cb347" />
 
 #### Start Shizuku
 
-<img :src="$withBase('/images/start_shizuku.png')" style="max-width:320px;width:100%">
+<img width="320px" height="100%" src="https://github.com/user-attachments/assets/1ad95cc2-a240-4751-a2b8-f6ce9f15f79f" />
 
 If it does not start, try disabling and enabling wireless debugging.
 
@@ -66,10 +64,10 @@ See [Android Developer](https://developer.android.com/studio/command-line/adb) f
 
 3. Enter `adb`, if success, you can see a long list of content instead of the prompt not finding adb.
 
-::: tip
-1. Please do not close this window. The "terminal" mentioned later refers to this window (if you closed the window, please go back to step 2)
-2. If you use PowerShell or Linux/Mac, all `adb` should be replaced with `./adb`
-:::
+> [!TIP]  
+> 1. Please do not close this window. The "terminal" mentioned later refers to this window (if you closed the window, please go back to step 2)<b/>
+> 2. If you use PowerShell or Linux/Mac, all `adb` should be replaced with `./adb`
+
 
 #### Setting `adb`
 
@@ -87,21 +85,20 @@ To use `adb` you first need to turn on USB debugging on your device, usually by 
    XXX      device
    ```
 
-::: tip
-The steps for enabling Developer Options on different devices may vary, please search for yourself.
-:::
+> [!TIP] 
+> The steps for enabling Developer Options on different devices may vary, please search for yourself.
 
 #### Start Shizuku
 
 Copy the command and paste into the terminal. If there is no problem, you will see that Shizuku has started successfully in Shizuku app.
 
 
-::: details Command for Shizuku v11.2.0+
+> [!NOTE]
+> Command for Shizuku v11.2.0+
+> ```
+> adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh
+> ```
 
-```
-adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh
-```
-:::
 
 ## FAQ
 
