@@ -1,4 +1,4 @@
-Below is a list of common problems and potential solutions. Before proceeding, please ensure you are using the latest version of the app. If your problem isn't listed or the solutions do not work for you, review the existing GitHub issues to see if your issue was already reported. Otherwise, please submit a GitHub issue or email thedjchidev@gmail.com.
+Below is a list of common problems and potential solutions. Before proceeding, please ensure you are using the latest version of the app. If your problem isn't listed or the solutions do not work for you, review the existing GitHub issues to see if your issue was already reported. Otherwise, please submit a GitHub issue.
 
 ## I can't install the Shizuku fork on my device
 * If you currently have the original Shizuku installed, you **must** uninstall it before installing this fork. The apps are signed with different developer keys.
