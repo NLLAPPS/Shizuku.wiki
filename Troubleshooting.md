@@ -26,10 +26,10 @@ If needed, follow these [instructions](../setup#pc) to enable USB debugging and 
     * ZTE Devices: Additionally, go to `Settings > Battery > Optimize by Scenes > Sleep Mode` and toggle ON and OFF again. Due to an OS bug, it shows as disabled by default but is actually enabled and will prevent Shizuku from starting on boot at night.
 * Ensure Shizuku is whitelisted in all firewall, ad-block, and VPN apps. They can restrict network access, which prevents Shizuku from starting.
 * Try re-granting the WRITE_SECURE_SETTINGS permission (required to toggle USB and Wireless Debugging on boot):
-  * `adb shell pm grant moe.shizuku.privileged.api android.permission.WRITE_SECURE_SETTINGS`
+  * `adb shell pm grant com.nll.shizuku.privileged.api android.permission.WRITE_SECURE_SETTINGS`
 * Try grant the following permissions to ensure Shizuku can run in the background:
-  * `adb shell cmd appops set moe.shizuku.privileged.api RUN_IN_BACKGROUND allow`
-  * `adb shell cmd appops set moe.shizuku.privileged.api RUN_ANY_IN_BACKGROUND allow`
+  * `adb shell cmd appops set com.nll.shizuku.privileged.api RUN_IN_BACKGROUND allow`
+  * `adb shell cmd appops set com.nll.shizuku.privileged.api RUN_ANY_IN_BACKGROUND allow`
 
 > [!NOTE]
 > Shizuku can only start on boot if you are on Android 11+. It will also only start once you are connected to a Wi-Fi network, as this is required for the startup process.
