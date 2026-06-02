@@ -123,7 +123,11 @@ Switch notification style to "Android" from "Notification" - "Notification shade
 Enable "USB debugging (Security options)" in "Developer options". **Note that this is a separate option from "USB debugging".**
 
 #### ColorOS (OPPO & OnePlus)
+Android 16 and above
+Disable "Disable system optimization" in "Developer options".
 
+
+Android 15 and below
 Disable "Permission monitoring" in "Developer options".
 
 #### Flyme (Meizu)
