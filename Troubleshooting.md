@@ -18,7 +18,7 @@ Once you have installed this fork, you can perform any future updates without un
 ## Shizuku isn't starting on boot
 
 > [!NOTE]
-If needed, follow these [instructions](../Setup#pc) to enable USB debugging and set up ADB on your computer so you can run the commands in this section.
+If needed, follow these [instructions](../wiki/Setup#pc) to enable USB debugging and set up ADB on your computer so you can run the commands in this section.
 
 * Ensure "Start on boot" is enabled in settings. If it was already enabled, try disabling and re-enabling it.
     * On some devices, there may be an additional per-app "Auto-start" setting which you must also enable.
