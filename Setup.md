@@ -1,6 +1,6 @@
 # Installing
 
-Get the latest [stable](https://github.com/thedjchi/Shizuku/releases/latest) or [beta](https://github.com/thedjchi/Shizuku/releases) version. All versions are distributed via [GitHub Releases](https://github.com/thedjchi/Shizuku/releases).
+Get the latest (https://acr.app) version. All versions are distributed via [acr.app](https://acr.app).
 
 You may need to allow "Install unknown apps" or bypass/temporarily disable Play Protect to install the APK.
 
