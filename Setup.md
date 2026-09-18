@@ -48,6 +48,9 @@ Wi-Fi is required to pair and start Shizuku with wireless debugging. If you enab
 > [!NOTE]
 Directions to enable and open developer options may vary by device. Please look up the [instructions](https://developer.android.com/studio/debug/dev-options#enable) for your manufacturer.
 
+>[!IMPORTANT]
+**On Android 17 and later, Settings.Global.ADB_ENABLED always returns 0 for third-party apps, regardless of whether USB debugging is enabled. Shizuku no longer relies on this value and instead assumes that USB debugging is enabled. Please make sure that USB debugging is enabled on your device before using Shizuku.**
+
 4. Enable both `USB debugging` and `Wireless debugging`. Tap "Allow" if prompted to allow wireless debugging on the current network.
 5. Tap the `Wireless debugging` row (not just the toggle) to enter the `Wireless debugging` sub-screen.
 6. Tap `Pair device with pairing code`.
